@@ -1,0 +1,63 @@
+{
+  "app": {
+    "title": "Flux",
+    "loading": "Yükleniyor...",
+    "retry": "Tekrar Dene",
+    "refresh": "Yenile"
+  },
+  "home": {
+    "searchPlaceholder": "Haber ara...",
+    "noResults": "Sonuç bulunamadı",
+    "offline": "Çevrimdışısınız",
+    "offlineMessage": "İnternet bağlantınızı kontrol edin ve tekrar deneyin",
+    "pullToRefresh": "Yenilemek için çekin"
+  },
+  "tabs": {
+    "all": "Tümü",
+    "local": "Yerel",
+    "global": "Küresel"
+  },
+  "article": {
+    "readOriginal": "Orijinali Oku",
+    "source": "Kaynak",
+    "publishedAt": "Yayınlanma",
+    "shareArticle": "Haberi Paylaş"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "sources": "Haber Kaynakları",
+    "about": "Hakkında"
+  },
+  "theme": {
+    "system": "Sistem",
+    "light": "Açık",
+    "dark": "Koyu"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe",
+    "es": "Español",
+    "fr": "Français",
+    "pt": "Português",
+    "ru": "Русский",
+    "zh": "中文",
+    "ar": "العربية",
+    "hi": "हिन्दी"
+  },
+  "errors": {
+    "networkError": "Ağ hatası oluştu",
+    "fetchError": "Haberler alınamadı",
+    "parseError": "Haber verileri işlenemedi",
+    "genericError": "Bir şeyler yanlış gitti"
+  },
+  "time": {
+    "justNow": "Şimdi",
+    "minutesAgo": "{{count}} dk önce",
+    "hoursAgo": "{{count}} sa önce",
+    "daysAgo": "{{count}} gün önce",
+    "today": "Bugün",
+    "yesterday": "Dün"
+  }
+}
