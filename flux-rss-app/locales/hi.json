@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Flux",
+    "subtitle": "RSS"
+  },
+  "tabs": {
+    "all": "सभी",
+    "local": "स्थानीय",
+    "global": "वैश्विक"
+  },
+  "search": {
+    "placeholder": "समाचार खोजें...",
+    "noResults": "कोई परिणाम नहीं मिला"
+  },
+  "article": {
+    "readOriginal": "मूल पढ़ें"
+  },
+  "offline": {
+    "message": "आप ऑफ़लाइन हैं",
+    "usingCache": "कैश किए गए लेख दिखाए जा रहे हैं",
+    "retry": "पुनः प्रयास करें"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "theme": "थीम",
+    "themeSystem": "सिस्टम",
+    "themeLight": "लाइट",
+    "themeDark": "डार्क"
+  },
+  "loading": "लोड हो रहा है...",
+  "error": "एक त्रुटि हुई",
+  "pullToRefresh": "ताज़ा करने के लिए खींचें"
+}

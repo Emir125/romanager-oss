@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Flux",
+    "subtitle": "RSS"
+  },
+  "tabs": {
+    "all": "الكل",
+    "local": "محلي",
+    "global": "عالمي"
+  },
+  "search": {
+    "placeholder": "البحث عن الأخبار...",
+    "noResults": "لم يتم العثور على نتائج"
+  },
+  "article": {
+    "readOriginal": "اقرأ الأصل"
+  },
+  "offline": {
+    "message": "أنت غير متصل بالإنترنت",
+    "usingCache": "عرض المقالات المخزنة مؤقتًا",
+    "retry": "إعادة المحاولة"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "theme": "المظهر",
+    "themeSystem": "النظام",
+    "themeLight": "فاتح",
+    "themeDark": "داكن"
+  },
+  "loading": "جارٍ التحميل...",
+  "error": "حدث خطأ",
+  "pullToRefresh": "اسحب للتحديث"
+}
