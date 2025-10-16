@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Flux",
+    "subtitle": "RSS"
+  },
+  "tabs": {
+    "all": "Tümü",
+    "local": "Yerel",
+    "global": "Küresel"
+  },
+  "search": {
+    "placeholder": "Haber ara...",
+    "noResults": "Sonuç bulunamadı"
+  },
+  "article": {
+    "readOriginal": "Orijinalini Oku"
+  },
+  "offline": {
+    "message": "Çevrimdışısınız",
+    "usingCache": "Önbellekteki haberler gösteriliyor",
+    "retry": "Tekrar Dene"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "themeSystem": "Sistem",
+    "themeLight": "Açık",
+    "themeDark": "Koyu"
+  },
+  "loading": "Yükleniyor...",
+  "error": "Bir hata oluştu",
+  "pullToRefresh": "Yenilemek için çekin"
+}

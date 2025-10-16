@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Flux",
+    "subtitle": "RSS"
+  },
+  "tabs": {
+    "all": "Tout",
+    "local": "Local",
+    "global": "Global"
+  },
+  "search": {
+    "placeholder": "Rechercher des actualités...",
+    "noResults": "Aucun résultat trouvé"
+  },
+  "article": {
+    "readOriginal": "Lire l'Original"
+  },
+  "offline": {
+    "message": "Vous êtes hors ligne",
+    "usingCache": "Affichage des articles en cache",
+    "retry": "Réessayer"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "theme": "Thème",
+    "themeSystem": "Système",
+    "themeLight": "Clair",
+    "themeDark": "Sombre"
+  },
+  "loading": "Chargement...",
+  "error": "Une erreur s'est produite",
+  "pullToRefresh": "Tirer pour actualiser"
+}

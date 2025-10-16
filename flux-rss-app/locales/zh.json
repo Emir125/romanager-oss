@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Flux",
+    "subtitle": "RSS"
+  },
+  "tabs": {
+    "all": "全部",
+    "local": "本地",
+    "global": "全球"
+  },
+  "search": {
+    "placeholder": "搜索新闻...",
+    "noResults": "未找到结果"
+  },
+  "article": {
+    "readOriginal": "阅读原文"
+  },
+  "offline": {
+    "message": "您处于离线状态",
+    "usingCache": "显示缓存的文章",
+    "retry": "重试"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "theme": "主题",
+    "themeSystem": "系统",
+    "themeLight": "浅色",
+    "themeDark": "深色"
+  },
+  "loading": "加载中...",
+  "error": "发生错误",
+  "pullToRefresh": "下拉刷新"
+}
