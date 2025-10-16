@@ -1,0 +1,63 @@
+{
+  "app": {
+    "title": "Flux",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "refresh": "Refresh"
+  },
+  "home": {
+    "searchPlaceholder": "Search news...",
+    "noResults": "No results found",
+    "offline": "You're offline",
+    "offlineMessage": "Check your internet connection and try again",
+    "pullToRefresh": "Pull to refresh"
+  },
+  "tabs": {
+    "all": "All",
+    "local": "Local",
+    "global": "Global"
+  },
+  "article": {
+    "readOriginal": "Read Original",
+    "source": "Source",
+    "publishedAt": "Published",
+    "shareArticle": "Share Article"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "sources": "News Sources",
+    "about": "About"
+  },
+  "theme": {
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe",
+    "es": "Español",
+    "fr": "Français",
+    "pt": "Português",
+    "ru": "Русский",
+    "zh": "中文",
+    "ar": "العربية",
+    "hi": "हिन्दी"
+  },
+  "errors": {
+    "networkError": "Network error occurred",
+    "fetchError": "Failed to fetch news",
+    "parseError": "Failed to parse news data",
+    "genericError": "Something went wrong"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "daysAgo": "{{count}}d ago",
+    "today": "Today",
+    "yesterday": "Yesterday"
+  }
+}

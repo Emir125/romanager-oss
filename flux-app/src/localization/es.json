@@ -1,0 +1,63 @@
+{
+  "app": {
+    "title": "Flux",
+    "loading": "Cargando...",
+    "retry": "Reintentar",
+    "refresh": "Actualizar"
+  },
+  "home": {
+    "searchPlaceholder": "Buscar noticias...",
+    "noResults": "No se encontraron resultados",
+    "offline": "Estás desconectado",
+    "offlineMessage": "Verifica tu conexión a internet e inténtalo de nuevo",
+    "pullToRefresh": "Desliza para actualizar"
+  },
+  "tabs": {
+    "all": "Todas",
+    "local": "Local",
+    "global": "Global"
+  },
+  "article": {
+    "readOriginal": "Leer Original",
+    "source": "Fuente",
+    "publishedAt": "Publicado",
+    "shareArticle": "Compartir Artículo"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "theme": "Tema",
+    "sources": "Fuentes de Noticias",
+    "about": "Acerca de"
+  },
+  "theme": {
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe",
+    "es": "Español",
+    "fr": "Français",
+    "pt": "Português",
+    "ru": "Русский",
+    "zh": "中文",
+    "ar": "العربية",
+    "hi": "हिन्दी"
+  },
+  "errors": {
+    "networkError": "Ocurrió un error de red",
+    "fetchError": "Error al obtener noticias",
+    "parseError": "Error al procesar datos de noticias",
+    "genericError": "Algo salió mal"
+  },
+  "time": {
+    "justNow": "Ahora mismo",
+    "minutesAgo": "hace {{count}}m",
+    "hoursAgo": "hace {{count}}h",
+    "daysAgo": "hace {{count}}d",
+    "today": "Hoy",
+    "yesterday": "Ayer"
+  }
+}
